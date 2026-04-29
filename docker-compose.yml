@@ -1,0 +1,21 @@
+version: "3.8"
+
+services:
+   app:
+    build: .
+    ports:
+      - "8000:5000"
+    env_file:
+      - .env
+    volumes:
+      - .:/app 
+    depends_on:
+      - redis
+    
+   redis:
+    image: redis:7
+    volumes:
+      - redis-data:/data
+
+volumes:
+  redis-data:      

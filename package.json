@@ -1,0 +1,11 @@
+{
+  "name": "node-docker-redis-app",
+  "version": "1.0.0",
+  "description": "Node + docker _ redis project",
+  "main": "app.js"
+},
+"author": ""
+"license": "ISC",
+"dependencies": {
+  "redis": "^5.12.1"
+}
